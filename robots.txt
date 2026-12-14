@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /bingo.html
-
-Sitemap: https://edufms.github.io/sitemap.xml
+Sitemap: https://eduardofms.com.br/sitemap.xml
